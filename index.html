@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>СфераБыта.тут: ремонт одежды, сумок и чемоданов в Астане, концепт сайта</title>
+<meta name="description" content="Замена молний, кнопки, заклёпки, люверсы, подшивка, ремонт сумок и чемоданов. Астана, Жирентаева, 14. Каждый день с 10:00 до 19:00.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#B92D17">
+<meta property="og:title" content="СфераБыта.тут"><meta property="og:description" content="Молния разошлась? Починим. Концепт сайта для показа"><meta property="og:type" content="website"><meta property="og:url" content="https://romankogay26.github.io/remont-astana-demo/"><meta property="og:image" content="https://romankogay26.github.io/remont-astana-demo/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="f/dela-gothic-one-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main">
+<section class="hero" id="jacket">
+<div class="lining"></div>
+<div class="tag"><b>СфераБыта.тут</b><span>Жирентаева, 14</span><span>каждый день</span><span>10:00–19:00</span></div>
+<canvas id="cloth" aria-hidden="true"></canvas>
+<header class="top"><a class="logo" href="#main">СфераБыта.тут</a><span class="concept">концепт сайта</span><a class="tel" href="tel:+77783025853">+7 778 302 58 53</a></header>
+<h1>Молния разошлась? Починим</h1>
+<div id="pull" class="pull" role="slider" tabindex="0" aria-label="Бегунок молнии" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30"></div>
+<div class="foot"><a class="btn" href="#ask">Написать мастеру</a><p id="hint" role="status">Потяните за бегунок</p></div>
+</section>
+
+<section class="do wrap"><h2>Что ещё приносят</h2>
+<dl><div><dt>Куртки и одежду</dt><dd>Замена молнии и бегунка, подшивка, подгонка по фигуре, пошив</dd></div>
+<div><dt>Сумки и рюкзаки</dt><dd>Молнии, кнопки, заклёпки, люверсы</dd></div>
+<div><dt>Чемоданы</dt><dd>Замена колёс и другой ремонт</dd></div>
+<div><dt>Кожу и палатки</dt><dd>Ремонт кожаных изделий, кошельков, палаток</dd></div></dl></section>
+
+<section class="names"><div class="wrap"><h2>Не знаете, как это называется?</h2><p class="lead">Нажмите на похожую деталь, и она попадёт в заявку.</p>
+<div class="bits">
+<button type="button" data-job="поставить кнопку"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="44" class="m1"/><circle cx="60" cy="60" r="33" class="m2"/><circle cx="60" cy="60" r="13" class="m1"/><path d="M42 47v26M78 47v26" class="spring"/></svg><b>Кнопка</b><span>Щёлкает и держит</span></button>
+<button type="button" data-job="поставить заклёпку"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="30" class="m1"/><circle cx="60" cy="60" r="23" class="m2"/><circle cx="60" cy="60" r="8" class="m3"/><path d="M18 30H102M18 90H102" class="st"/></svg><b>Заклёпка</b><span>Крепит шов, не открывается</span></button>
+<button type="button" data-job="поставить люверс"><svg viewBox="0 0 120 120"><path fill-rule="evenodd" class="m1" d="M60 14a46 46 0 1 0 0 92 46 46 0 0 0 0-92Zm0 25a21 21 0 1 1 0 42 21 21 0 0 1 0-42Z"/><circle cx="60" cy="60" r="33" class="ring"/><path d="M60 60Q90 72 112 112" class="cord"/></svg><b>Люверс</b><span>Кольцо для шнурка</span></button>
+<button type="button" data-job="заменить бегунок"><svg viewBox="0 0 120 120"><path d="M38 16Q60 6 82 16L76 52Q60 60 44 52Z" class="m1"/><rect x="52" y="22" width="16" height="24" rx="5" class="m2"/><path fill-rule="evenodd" class="m1" d="M51 44H69L74 106Q60 116 46 106ZM55 84V99H65V84Z"/></svg><b>Бегунок</b><span>Ездит по молнии</span></button>
+</div></div></section>
+
+<section class="ask" id="ask"><div class="wrap"><h2>Напишите мастеру</h2>
+<form id="form" novalidate>
+<p class="say">Здравствуйте! У меня <label class="sr" for="thing">Вещь</label><select id="thing" name="thing"></select>, нужно <label class="sr" for="job">Работа</label><select id="job" name="job"></select>. Меня зовут <label class="sr" for="name">Имя</label><input id="name" name="name" autocomplete="given-name" placeholder="имя" size="9" aria-describedby="err">, мой номер <label class="sr" for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 700 000 00 00" size="15" aria-describedby="err">.</p>
+<p class="err" id="err" role="alert"></p><button class="btn dark" type="submit">Отправить</button></form>
+<div id="done" class="done" hidden tabindex="-1"><p id="msg" class="bubble"></p><p>Так сообщение увидит мастер. Это показ, поэтому ничего не отправлено.</p><button type="button" class="link" id="edit">Изменить сообщение</button></div></div></section>
+
+<section class="find wrap"><h2>Жирентаева,&nbsp;14</h2><div><p>Вход также с улицы Петрова. Каждый день с 10:00 до 19:00.</p><p class="links"><a href="tel:+77172426682">+7 7172 42 66 82</a><a href="https://yandex.kz/maps/?pt=71.474863,51.150468&amp;z=17&amp;l=map" target="_blank" rel="noopener">Яндекс Карты</a><a href="https://2gis.kz/astana/search/%D0%A1%D1%84%D0%B5%D1%80%D0%B0%D0%91%D1%8B%D1%82%D0%B0" target="_blank" rel="noopener">2ГИС</a><a href="https://instagram.com/knopki_zaklepki_astana" target="_blank" rel="noopener">Instagram</a></p>
+<p class="rate">Оценка 5,0 на Яндекс Картах, 50 оценок. Декабрь 2026</p></div></section>
+</main>
+<footer class="wrap"><p>Это концепт сайта для показа владельцу мастерской, не официальная страница. Сообщения никуда не уходят.</p></footer>
+<div class="sticky" id="sticky"><a class="btn" href="#ask">Написать мастеру</a></div>
+<script src="zip.js" defer></script><script src="form.js" defer></script></body></html>
